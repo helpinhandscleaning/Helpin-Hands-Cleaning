@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Helpin Hands Cleaning</title>
+  <meta name="description" content="Professional residential and commercial cleaning — move-in/move-out, deep cleaning, Airbnb turnovers. Contact: 470-360-9669" />
+  <style>
+    :root{--accent:#f6c84c;--dark:#1f2937;--muted:#6b7280;--card:#ffffff}
+    *{box-sizing:border-box}
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial;line-height:1.5;margin:0;color:var(--dark);background:#f3f4f6}
+    .container{max-width:980px;margin:28px auto;padding:20px}
+    header{display:flex;gap:16px;align-items:center}
+    .logo{width:72px;height:72px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#ffd76a);display:flex;align-items:center;justify-content:center;font-weight:700}
+    h1{margin:0;font-size:1.6rem}
+    p.lead{color:var(--muted);margin-top:6px}
+    .grid{display:grid;grid-template-columns:1fr;gap:18px;margin-top:20px}
+    @media(min-width:800px){.grid{grid-template-columns:2fr 1fr}}
+    .card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(15,23,42,0.06)}
+    ul.services{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:8px}
+    ul.services li{padding:8px 10px;border-radius:8px;background:#f9fafb}
+    .cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:600}
+    .btn-primary{background:var(--dark);color:white}
+    .btn-accent{background:var(--accent);color:var(--dark)}
+    .contact{font-weight:700}
+    .small{color:var(--muted);font-size:0.95rem}
+    footer{margin-top:18px;text-align:center;color:var(--muted);font-size:0.9rem}
+    .rates{display:grid;gap:8px}
+    .rate-item{display:flex;justify-content:space-between;padding:10px;border-radius:8px;background:#fbfbfb}
+    .gallery{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+    .gallery div{flex:1 1 30%;min-height:80px;border-radius:8px;background:linear-gradient(180deg,#fff,#f7f7f7);box-shadow:inset 0 -1px 0 rgba(0,0,0,0.03);display:flex;align-items:center;justify-content:center;color:var(--muted)}
+    .badge{display:inline-block;padding:6px 8px;border-radius:999px;background:#eef2ff;color:#3730a3;font-weight:700;font-size:0.8rem}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">HH</div>
+      <div>
+        <h1>Helpin Hands Cleaning</h1>
+        <p class="lead">Professional • Reliable • Affordable — Residential & Commercial cleaning in your area</p>
+      </div>
+    </header>
+
+    <main class="grid">
+      <section class="card">
+        <span class="badge">Services</span>
+        <h2 style="margin-top:10px">What we do</h2>
+        <ul class="services" aria-label="services list">
+          <li>Standard Cleaning</li>
+          <li>Deep Cleaning</li>
+          <li>Move-In / Move-Out</li>
+          <li>Airbnb / Rental Turnovers</li>
+          <li>Commercial / Office Cleaning</li>
+          <li>One-time & Recurring</li>
+        </ul>
+
+        <h3 style="margin-top:16px">Why choose Helpin Hands?</h3>
+        <ul class="small">
+          <li>Fast & detailed service</li>
+          <li>Flexible scheduling — same day & next day available</li>
+          <li>Satisfaction guaranteed</li>
+        </ul>
+
+        <div style="margin-top:14px" class="gallery">
+          <div>Clean Kitchen</div>
+          <div>Fresh Bathroom</div>
+          <div>Shiny Floors</div>
+        </div>
+
+        <h3 style="margin-top:18px">Rates (starting)</h3>
+        <div class="rates">
+          <div class="rate-item"><span>Standard Cleaning</span><strong>$75+</strong></div>
+          <div class="rate-item"><span>Deep Cleaning</span><strong>$150+</strong></div>
+          <div class="rate-item"><span>Move-In / Move-Out</span><strong>$200+</strong></div>
+        </div>
+
+      </section>
+
+      <aside class="card">
+        <h3>Book now</h3>
+        <p class="small">Call or email to schedule — quick responses and free estimates.</p>
+        <p class="contact">Phone: <a href="tel:+14703609669">470-360-9669</a></p>
+        <p class="contact">Email: <a href="mailto:Nbhelpinhands@gmail.com">Nbhelpinhands@gmail.com</a></p>
+
+        <div class="cta">
+          <a class="btn btn-primary" href="tel:+14703609669">Call Now</a>
+          <a class="btn btn-accent" href="mailto:Nbhelpinhands@gmail.com?subject=Cleaning%20Request">Email Us</a>
+        </div>
+
+        <div style="margin-top:12px">
+          <h4 style="margin:0">Service Area</h4>
+          <p class="small">Serving the greater Atlanta / GA area</p>
+        </div>
+
+        <div style="margin-top:14px">
+          <h4 style="margin:0">Quick FAQ</h4>
+          <p class="small">Do you bring supplies? <strong>Yes — we bring standard cleaning supplies.</strong></p>
+          <p class="small">Are you insured? <strong>Yes</strong></p>
+        </div>
+
+      </aside>
+    </main>
+
+    <section style="margin-top:18px" class="card">
+      <h3>Testimonials</h3>
+      <p class="small">“Great service — punctual and thorough. Highly recommended!” — J. B.</p>
+      <p class="small">“Made our Airbnb turnover fast and easy.” — S. M.</p>
+    </section>
+
+    <footer>
+      <p>© 2025 Helpin Hands Cleaning · Phone: 470-360-9669 · Email: Nbhelpinhands@gmail.com</p>
+    </footer>
+  </div>
+</body>
+</html>
